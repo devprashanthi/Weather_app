@@ -1,0 +1,35 @@
+<head>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="card">
+    <h1>Weather App🌦️</h1>
+
+    <div class="search-box">
+    <input type="text" id="cityInput" placeholder="Enter city">
+    <button id="searchBtn">Search</button>
+    </div>
+
+    <select id="unitSelect">
+    <option value="metric">°C</option>
+    <option value="imperial">°F</option>
+    </select>
+
+    <img id="weatherIcon" alt="weatherIcon">
+    
+    <h2 id="cityName"></h2>
+    <h3 id="temp">--°C</h3>
+    <h3 id="condition">--</h3>
+    <p id="errorMsg"></p>
+    <p id="humidity"></p>
+    <p id="wind"></p>
+
+    <div id="forecast"></div>
+
+    <p id="extra"></p>
+
+</div>
+    
+<script src="script.js"></script>
+</body>
